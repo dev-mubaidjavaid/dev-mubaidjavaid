@@ -46,8 +46,8 @@ export function BrandOpenSource () {
           <div className='relative z-10 grid min-h-[520px] lg:grid-cols-[0.9fr_1.1fr] lg:items-center'>
             <motion.div
               className='px-6 pb-8 pt-12 sm:px-8 md:px-10 md:pt-14 lg:px-12 lg:py-16 xl:px-16'
-              initial={reduce ? false : { opacity: 0, y: 18 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={reduce ? false : { y: 18 }}
+              whileInView={{ y: 0 }}
               viewport={{ once: true, margin: '-8%' }}
               transition={{ duration: brandMotion.durationSlow, ease: brandMotion.ease }}
             >
@@ -89,8 +89,8 @@ export function BrandOpenSource () {
 
             <motion.div
               className='px-5 pb-10 sm:px-8 md:px-10 lg:px-10 lg:py-12 lg:pl-4 xl:pr-14'
-              initial={reduce ? false : { opacity: 0, x: 24 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              initial={reduce ? false : { x: 24 }}
+              whileInView={{ x: 0 }}
               viewport={{ once: true, margin: '-8%' }}
               transition={{
                 duration: brandMotion.durationSlow,

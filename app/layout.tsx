@@ -59,7 +59,8 @@ export const metadata: Metadata = {
   },
   description: site.description,
   alternates: {
-    canonical: '/'
+    // Absolute homepage — avoid tools normalizing bare `/` to `/index`.
+    canonical: site.url
   },
   openGraph: {
     title: `${site.name} · ${site.role} (${site.roleSecondary})`,

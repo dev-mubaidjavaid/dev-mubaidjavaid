@@ -83,7 +83,7 @@ export function BrandHero () {
             {site.name}
           </p>
 
-          <h1 className='mt-6 max-w-[18ch] font-display text-[clamp(1.35rem,2.8vw,2rem)] font-semibold leading-[1.2] tracking-[-0.02em] text-white text-pretty'>
+          <h1 className='mt-6 max-w-[28ch] font-display text-[clamp(1.35rem,2.8vw,2rem)] font-semibold leading-[1.2] tracking-[-0.02em] text-white text-pretty'>
             {heroContent.line}
           </h1>
 

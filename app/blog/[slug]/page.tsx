@@ -3,7 +3,7 @@ import { BlogPostHero } from '@/components/blog/BlogPostHero'
 import { BlogReadingAside } from '@/components/blog/BlogReadingAside'
 import { getPostBySlug, posts } from '@/data/posts'
 import { site } from '@/data/site'
-import { pageMetadata } from '@/lib/seo'
+import { absoluteCanonical, pageMetadata } from '@/lib/seo'
 import { ArrowRight, ChevronLeft } from 'lucide-react'
 import type { Metadata } from 'next'
 import Link from 'next/link'
@@ -33,7 +33,7 @@ export async function generateMetadata ({
     })
   }
 
-  const canonical = new URL(`/blog/${post.slug}`, site.url)
+  const canonical = absoluteCanonical(`/blog/${post.slug}`)
   const brandedTitle = `${post.title} · ${site.name}`
 
   return {

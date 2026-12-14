@@ -85,9 +85,9 @@ export function BrandTechnologies () {
           <AnimatePresence mode='wait'>
             <motion.ul
               key={group.id}
-              initial={reduce ? false : { opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={reduce ? undefined : { opacity: 0, y: -8 }}
+              initial={reduce ? false : { y: 12 }}
+              animate={{ y: 0 }}
+              exit={reduce ? undefined : { y: -8 }}
               transition={{
                 duration: brandMotion.duration,
                 ease: brandMotion.ease
@@ -115,7 +115,7 @@ export function BrandTechnologies () {
                   <span className='grid h-14 w-14 place-items-center sm:h-16 sm:w-16'>
                     <Image
                       src={item.logo}
-                      alt=''
+                      alt={item.name}
                       width={64}
                       height={64}
                       className='!h-14 !w-14 object-contain sm:!h-16 sm:!w-16'

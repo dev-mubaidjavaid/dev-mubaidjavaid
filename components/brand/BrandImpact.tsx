@@ -97,8 +97,8 @@ export function BrandImpact () {
       {featured ? (
         <motion.article
           className='relative z-10'
-          initial={reduce ? false : { opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
+          initial={reduce ? false : { y: 20 }}
+          whileInView={{ y: 0 }}
           viewport={{ once: true, margin: '-8%' }}
           transition={{ duration: brandMotion.durationSlow, ease: brandMotion.ease }}
         >
@@ -174,8 +174,8 @@ export function BrandImpact () {
           {rest.map((item, i) => (
             <motion.li
               key={item.slug}
-              initial={reduce ? false : { opacity: 0, y: 14 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={reduce ? false : { y: 14 }}
+              whileInView={{ y: 0 }}
               viewport={{ once: true, margin: '-6%' }}
               transition={{ duration: brandMotion.duration, ease: brandMotion.ease }}
             >

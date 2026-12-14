@@ -38,8 +38,8 @@ export function WriteStageVisual ({ className }: { className?: string }) {
 
       <motion.div
         className='relative z-10 w-full max-w-lg'
-        initial={reduce ? false : { opacity: 0, y: 16 }}
-        animate={inView || reduce ? { opacity: 1, y: 0 } : undefined}
+        initial={reduce ? false : { y: 16 }}
+        animate={inView || reduce ? { y: 0 } : undefined}
         transition={{ duration: brandMotion.duration, ease: brandMotion.ease }}
       >
         <p className={cn(brandType.mono, 'text-current/50')}>Workbench notes</p>
@@ -112,8 +112,8 @@ export function ConnectStageVisual ({ className }: { className?: string }) {
           <motion.div
             key={step.id}
             className='border-t border-current/12 py-5 first:border-t-0 first:pt-0'
-            initial={reduce ? false : { opacity: 0, x: 12 }}
-            animate={inView || reduce ? { opacity: 1, x: 0 } : undefined}
+            initial={reduce ? false : { x: 12 }}
+            animate={inView || reduce ? { x: 0 } : undefined}
             transition={{
               duration: brandMotion.duration,
               delay: reduce ? 0 : i * 0.08,

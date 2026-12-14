@@ -1,4 +1,5 @@
 import { experience, site } from '@/data/site'
+import { getSiteOrigin } from '@/lib/site-url'
 import type { Metadata } from 'next'
 
 const ogImage = {
@@ -8,12 +9,24 @@ const ogImage = {
   alt: `${site.name} · ${site.role} · ${site.roleSecondary}`
 }
 
+/** Homepage and section paths → absolute canonical. Never emit `/index`. */
+export function absoluteCanonical (path = '/'): string {
+  const origin = getSiteOrigin()
+  const raw = (path || '/').trim() || '/'
+  if (raw === '/' || raw === '/index' || raw === 'index') {
+    return `${origin}/`
+  }
+  const withSlash = raw.startsWith('/') ? raw : `/${raw}`
+  const cleaned = withSlash.replace(/\/index$/i, '').replace(/\/+$/, '') || ''
+  return `${origin}${cleaned}`
+}
+
 export function pageMetadata (input: {
   title: string
   description: string
   path?: string
 }): Metadata {
-  const canonical = new URL(input.path ?? '/', site.url)
+  const canonical = absoluteCanonical(input.path ?? '/')
   // Layout template appends ` · ${site.name}` — do not duplicate here.
   const brandedTitle = `${input.title} · ${site.name}`
 

@@ -58,8 +58,8 @@ export function TimelineRail ({ items }: { items: Item[] }) {
             <motion.li
               key={`${item.title}-${item.year}`}
               className='relative pb-12 pl-8 last:pb-0 md:px-10 md:pb-0 md:pt-14 md:first:pl-0 md:last:pr-0'
-              initial={reduce ? false : { opacity: 0, y: 22 }}
-              animate={inView || reduce ? { opacity: 1, y: 0 } : undefined}
+              initial={reduce ? false : { y: 22 }}
+              animate={inView || reduce ? { y: 0 } : undefined}
               transition={{
                 duration: brandMotion.durationSlow,
                 delay: reduce ? 0 : 0.12 + i * 0.12,

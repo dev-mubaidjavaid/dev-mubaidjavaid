@@ -5,6 +5,10 @@ import { cn } from '@/lib/utils'
 import { motion, useReducedMotion } from 'framer-motion'
 import type { ReactNode } from 'react'
 
+/**
+ * Scroll reveal — transform only.
+ * Never start at opacity:0: crawlers that ignore invisible text would see an empty page.
+ */
 export function MotionReveal ({
   children,
   className,
@@ -23,8 +27,8 @@ export function MotionReveal ({
   return (
     <motion.div
       className={cn('h-full', className)}
-      initial={{ opacity: 0, y: brandMotion.revealY }}
-      whileInView={{ opacity: 1, y: 0 }}
+      initial={{ y: brandMotion.revealY }}
+      whileInView={{ y: 0 }}
       viewport={{ once: true, margin: '-12% 0px' }}
       transition={{
         duration: brandMotion.duration,
@@ -55,8 +59,8 @@ export function MotionRevealIn ({
   return (
     <motion.div
       className={cn(className)}
-      initial={{ opacity: 0, y: brandMotion.revealY }}
-      animate={{ opacity: 1, y: 0 }}
+      initial={{ y: brandMotion.revealY }}
+      animate={{ y: 0 }}
       transition={{
         duration: brandMotion.durationSlow,
         delay,

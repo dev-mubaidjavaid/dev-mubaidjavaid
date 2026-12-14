@@ -18,8 +18,8 @@ function FloatingHex ({ className }: { className?: string }) {
         'relative h-[180px] w-[180px] md:h-[210px] md:w-[210px]',
         className
       )}
-      initial={reduce ? false : { opacity: 0, scale: 0.88, y: 18 }}
-      whileInView={{ opacity: 1, scale: 1, y: 0 }}
+      initial={reduce ? false : { scale: 0.88, y: 18 }}
+      whileInView={{ scale: 1, y: 0 }}
       viewport={{ once: true, margin: '-6%' }}
       transition={{ duration: 0.8, ease: brandMotion.ease }}
     >
@@ -179,8 +179,8 @@ export function BrandContact () {
                   {rows.map((row, i) => (
                     <motion.li
                       key={row.label}
-                      initial={reduce ? false : { opacity: 0, y: 10 }}
-                      whileInView={{ opacity: 1, y: 0 }}
+                      initial={reduce ? false : { y: 10 }}
+                      whileInView={{ y: 0 }}
                       viewport={{ once: true }}
                       transition={{
                         duration: brandMotion.duration,

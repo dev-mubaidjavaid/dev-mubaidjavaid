@@ -94,8 +94,8 @@ export function NetworkGraph ({
             <motion.div
               key={layer.key}
               className='border border-current/15 bg-current/[0.04]'
-              initial={reduce ? false : { opacity: 0, y: 14 }}
-              animate={inView || reduce ? { opacity: 1, y: 0 } : undefined}
+              initial={reduce ? false : { y: 14 }}
+              animate={inView || reduce ? { y: 0 } : undefined}
               transition={{
                 duration: brandMotion.duration,
                 delay: reduce ? 0 : i * 0.08,

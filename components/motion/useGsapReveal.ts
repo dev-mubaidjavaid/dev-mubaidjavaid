@@ -53,14 +53,14 @@ export function useGsapReveal (
 
         gsap.fromTo(
           els,
-          { opacity: 0, y },
+          { y },
           {
-            opacity: 1,
             y: 0,
             duration: 0.7,
             delay,
             stagger,
             ease: 'power3.out',
+            immediateRender: false,
             scrollTrigger: {
               trigger: containerRef.current!,
               start,

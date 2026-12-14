@@ -114,8 +114,8 @@ export function ProcessDeliveryVisual ({ className }: { className?: string }) {
             <motion.div
               key={phase.id}
               className='flex flex-col gap-3'
-              initial={reduce ? false : { opacity: 0, y: 16 }}
-              animate={inView || reduce ? { opacity: 1, y: 0 } : undefined}
+              initial={reduce ? false : { y: 16 }}
+              animate={inView || reduce ? { y: 0 } : undefined}
               transition={{
                 duration: brandMotion.duration,
                 delay: reduce ? 0 : i * 0.07,

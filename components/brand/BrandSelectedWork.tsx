@@ -75,15 +75,16 @@ export function BrandSelectedWork () {
             )
           }
           if (copy.length) {
+            // Transform only — keep copy opaque for crawlers / a11y contrast.
             gsap.fromTo(
               copy,
-              { opacity: 0, y: 22 },
+              { y: 22 },
               {
-                opacity: 1,
                 y: 0,
                 duration: brandMotion.duration,
                 stagger: brandMotion.stagger,
                 ease: 'power3.out',
+                immediateRender: false,
                 scrollTrigger: {
                   trigger: row,
                   start: 'top 80%',

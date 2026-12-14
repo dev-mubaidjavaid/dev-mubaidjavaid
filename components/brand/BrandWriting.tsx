@@ -61,8 +61,8 @@ export function BrandWriting () {
 
           <motion.div
             className='relative z-10 flex h-full max-w-xl flex-col'
-            initial={reduce ? false : { opacity: 0, y: 18 }}
-            whileInView={{ opacity: 1, y: 0 }}
+            initial={reduce ? false : { y: 18 }}
+            whileInView={{ y: 0 }}
             viewport={{ once: true, margin: '-8%' }}
             transition={{ duration: brandMotion.durationSlow, ease: brandMotion.ease }}
           >
@@ -183,8 +183,8 @@ export function BrandWriting () {
               {index.map((post, i) => (
                 <motion.li
                   key={post.slug}
-                  initial={reduce ? false : { opacity: 0, y: 12 }}
-                  whileInView={{ opacity: 1, y: 0 }}
+                  initial={reduce ? false : { y: 12 }}
+                  whileInView={{ y: 0 }}
                   viewport={{ once: true, margin: '-6%' }}
                   transition={{
                     duration: brandMotion.duration,

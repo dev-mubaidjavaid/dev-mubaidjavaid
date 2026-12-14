@@ -1,0 +1,25 @@
+# M Ubaid Javaid
+
+> Software Engineer in Multan, Pakistan building full-stack MERN and Next.js products for fintech, healthcare, and SaaS.
+
+## Site
+
+- Home: https://mubaidjavaid.vercel.app/
+- Work / case studies: https://mubaidjavaid.vercel.app/projects
+- Writing: https://mubaidjavaid.vercel.app/blog
+- About: https://mubaidjavaid.vercel.app/about
+- Services: https://mubaidjavaid.vercel.app/services
+- Contact: https://mubaidjavaid.vercel.app/contact
+
+## Contact
+
+- Email: mubaidjavaid97@gmail.com
+- GitHub: https://github.com/MUbaidJavaid
+- LinkedIn: https://www.linkedin.com/in/m-ubaid-javaid-260735407
+
+## Focus
+
+- Full-stack MERN (MongoDB, Express, React, Node.js)
+- Next.js App Router production apps
+- SaaS, fintech, healthcare, and operational platforms
+- Remote-ready freelance, contract, and full-time collaboration

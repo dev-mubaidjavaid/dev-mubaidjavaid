@@ -119,8 +119,8 @@ export function ProofSignalStage ({
             <motion.div
               key={stat.href}
               className='relative border-b border-white/10 last:border-b-0 md:border-b-0'
-              initial={reduce ? false : { opacity: 0, y: 16 }}
-              animate={inView || reduce ? { opacity: 1, y: 0 } : undefined}
+              initial={reduce ? false : { y: 16 }}
+              animate={inView || reduce ? { y: 0 } : undefined}
               transition={{
                 duration: brandMotion.duration,
                 delay: reduce ? 0 : i * 0.08,

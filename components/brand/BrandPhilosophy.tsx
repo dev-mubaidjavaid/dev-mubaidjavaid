@@ -122,8 +122,8 @@ export function BrandPhilosophy () {
           <motion.p
             key={active}
             className='mt-6 max-w-[42ch] text-sm leading-relaxed text-body md:mt-8 md:text-base'
-            initial={reduce ? false : { opacity: 0, y: 8 }}
-            animate={{ opacity: 1, y: 0 }}
+            initial={reduce ? false : { y: 8 }}
+            animate={{ y: 0 }}
             transition={{ duration: 0.35, ease: brandMotion.ease }}
           >
             {BELIEFS[active].note}
@@ -173,8 +173,8 @@ function PrincipleRow ({
 
   return (
     <motion.li
-      initial={reduce ? false : { opacity: 0, y: 12 }}
-      whileInView={{ opacity: 1, y: 0 }}
+      initial={reduce ? false : { y: 12 }}
+      whileInView={{ y: 0 }}
       viewport={{ once: true, margin: '-6%' }}
       transition={{
         duration: brandMotion.duration,

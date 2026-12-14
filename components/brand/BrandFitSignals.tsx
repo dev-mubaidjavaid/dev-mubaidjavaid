@@ -108,8 +108,8 @@ export function BrandFitSignals () {
                 i % 2 === 1 &&
                   'md:border-l md:border-heading/10 lg:border-l-0'
               )}
-              initial={reduce ? false : { opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={reduce ? false : { y: 16 }}
+              whileInView={{ y: 0 }}
               viewport={{ once: true, margin: '-8%' }}
               transition={{
                 duration: brandMotion.duration,
