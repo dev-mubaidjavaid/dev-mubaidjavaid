@@ -62,8 +62,8 @@ export const metadata: Metadata = {
   creator: site.name,
   keywords: [...siteKeywords],
   alternates: {
-    // Absolute homepage — avoid tools normalizing bare `/` to `/index`.
-    canonical: site.url
+    // Origin + `/` only — never `/index` (Vercel env sometimes appends it).
+    canonical: `${new URL(site.url).origin}/`
   },
   openGraph: {
     title: `${site.name} · ${site.role} (${site.roleSecondary})`,

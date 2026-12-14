@@ -4,12 +4,20 @@
  * Prefer NEXT_PUBLIC_SITE_URL (custom domain or primary).
  * Never publish preview hosts (e.g. mubaidjavaid-ten.vercel.app) as canonical —
  * even if that value is mistakenly set in Vercel env.
+ *
+ * Always return origin only (scheme + host). Paths like `/index` in env must
+ * never become the published canonical.
  */
 const FALLBACK = 'https://mubaidjavaid.vercel.app'
 
 function normalizeOrigin (raw: string): string {
   const withProtocol = raw.startsWith('http') ? raw : `https://${raw}`
-  return withProtocol.replace(/\/$/, '')
+  try {
+    // url.origin drops /index, trailing paths, and query — fixes AITDK /index canonical.
+    return new URL(withProtocol).origin
+  } catch {
+    return withProtocol.replace(/\/$/, '').replace(/\/index$/i, '')
+  }
 }
 
 function isUnsafeSeoHost (origin: string): boolean {

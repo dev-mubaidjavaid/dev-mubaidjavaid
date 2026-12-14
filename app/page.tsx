@@ -2,6 +2,7 @@ import { BrandBuiltWith } from '@/components/brand/BrandBuiltWith'
 import { BrandContact } from '@/components/brand/BrandContact'
 import { BrandFaq } from '@/components/brand/BrandFaq'
 import { BrandFitSignals } from '@/components/brand/BrandFitSignals'
+import { BrandGeoIntro } from '@/components/brand/BrandGeoIntro'
 import { BrandHero } from '@/components/brand/BrandHero'
 import { BrandImpact } from '@/components/brand/BrandImpact'
 import { BrandOpenSource } from '@/components/brand/BrandOpenSource'
@@ -37,6 +38,7 @@ export default function HomePage () {
       />
       <HomeSectionNav />
       <BrandHero />
+      <BrandGeoIntro />
       <BrandBuiltWith />
       <BrandFitSignals />
       <BrandProof />

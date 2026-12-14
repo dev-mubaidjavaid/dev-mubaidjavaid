@@ -4,6 +4,7 @@ import { cn } from '@/lib/utils'
 import { useEffect, useState } from 'react'
 
 const SECTIONS = [
+  { href: '#overview', id: 'overview', label: 'Overview' },
   { href: '#proof', id: 'proof', label: 'Proof' },
   { href: '#work', id: 'work', label: 'Work' },
   { href: '#impact', id: 'impact', label: 'Impact' },

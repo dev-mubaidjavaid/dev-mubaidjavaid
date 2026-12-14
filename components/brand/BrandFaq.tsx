@@ -1,28 +1,24 @@
-import { BrandSection } from '@/components/brand/system/BrandSection'
 import { homeFaqs } from '@/data/site'
-import { brandSpace, brandType } from '@/lib/brand-system'
+import { brandType } from '@/lib/brand-system'
 import { cn } from '@/lib/utils'
 
 /**
- * Server-rendered FAQ — visible in HTML for SEO/GEO crawlers.
- * Uses native details/summary (no client JS, keyboard accessible).
+ * Pure server FAQ — no client BrandSection wrapper.
+ * Native details/summary so AI crawlers see full Q&A text in HTML.
  */
 export function BrandFaq () {
   return (
-    <BrandSection
+    <section
       id='faq'
-      layout='band'
       className='min-h-0 border-t border-border/70 bg-white'
+      aria-labelledby='faq-heading'
     >
-      <div
-        className={cn(
-          'mx-auto w-full max-w-[1180px]',
-          brandSpace.railX,
-          'py-16 md:py-20 lg:py-24'
-        )}
-      >
+      <div className='mx-auto w-full max-w-[1180px] px-6 py-16 md:px-10 md:py-20 lg:px-12 lg:py-24'>
         <p className={brandType.label}>FAQ · Hiring & delivery</p>
-        <h2 className={cn('mt-3 max-w-[18ch]', brandType.title)}>
+        <h2
+          id='faq-heading'
+          className={cn('mt-3 max-w-[18ch]', brandType.title)}
+        >
           Questions founders ask before we start.
         </h2>
         <p className={cn('mt-5', brandType.lead)}>
@@ -54,6 +50,6 @@ export function BrandFaq () {
           ))}
         </div>
       </div>
-    </BrandSection>
+    </section>
   )
 }

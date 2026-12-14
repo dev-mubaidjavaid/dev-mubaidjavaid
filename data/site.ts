@@ -26,8 +26,8 @@ export const navItems = [
 ] as const
 
 export const heroContent = {
-  /** Shares title keywords (Software Engineer / MERN / Next.js) for title-link alignment. */
-  line: 'Software Engineer for MERN and Next.js products',
+  /** H1 must share title words (Software Engineer / MERN / Next.js) for GEO/SEO title-link. */
+  line: 'Software Engineer (MERN / Next.js) — Multan',
   paragraph:
     'I build production SaaS, fintech, and healthcare platforms end-to-end — Next.js interfaces, Node APIs, and data models your team can extend after launch. Based in Multan; remote-ready worldwide.',
   availability: 'Open to freelance, contract, and full-time collaboration.',
