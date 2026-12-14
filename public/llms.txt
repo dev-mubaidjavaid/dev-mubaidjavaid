@@ -23,3 +23,11 @@
 - Next.js App Router production apps
 - SaaS, fintech, healthcare, and operational platforms
 - Remote-ready freelance, contract, and full-time collaboration
+
+## FAQ (summary)
+
+- Work: full-stack MERN / Next.js products from discovery through handover
+- Remote: yes — Multan-based, worldwide clients
+- Evaluate fit: case studies + GitHub on this site before contact
+- Stack: Next.js, React, TypeScript, Node, Express, MongoDB/PostgreSQL
+- Engagement: freelance, contract, or full-time when ownership is clear

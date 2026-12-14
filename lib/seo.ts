@@ -1,6 +1,21 @@
-import { experience, site } from '@/data/site'
+import { experience, homeFaqs, site } from '@/data/site'
 import { getSiteOrigin } from '@/lib/site-url'
 import type { Metadata } from 'next'
+
+export const siteKeywords = [
+  'Software Engineer',
+  'MERN Stack',
+  'Next.js',
+  'Full-Stack Developer',
+  'React',
+  'Node.js',
+  'Multan',
+  'Pakistan',
+  'SaaS',
+  'Fintech',
+  'Healthcare software',
+  'Freelance Next.js developer'
+] as const
 
 const ogImage = {
   url: site.ogImage,
@@ -33,12 +48,22 @@ export function pageMetadata (input: {
   return {
     title: input.title,
     description: input.description,
+    authors: [{ name: site.name, url: site.url }],
+    creator: site.name,
+    keywords: [...siteKeywords],
     alternates: {
       canonical
     },
     robots: {
       index: true,
-      follow: true
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        'max-image-preview': 'large',
+        'max-snippet': -1,
+        'max-video-preview': -1
+      }
     },
     openGraph: {
       title: brandedTitle,
@@ -46,7 +71,7 @@ export function pageMetadata (input: {
       url: canonical,
       siteName: site.name,
       type: 'website',
-      locale: 'en',
+      locale: 'en_US',
       images: [ogImage]
     },
     twitter: {
@@ -58,13 +83,32 @@ export function pageMetadata (input: {
   }
 }
 
+/** FAQPage JSON-LD — only for FAQs that appear as visible HTML on the page. */
+export function faqPageJsonLd (
+  items: ReadonlyArray<{ question: string; answer: string }> = homeFaqs
+) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    '@id': `${site.url}#faq`,
+    mainEntity: items.map(item => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.answer
+      }
+    }))
+  }
+}
+
 export function personJsonLd () {
   return {
     '@context': 'https://schema.org',
     '@type': 'Person',
     '@id': `${site.url}#person`,
     name: site.name,
-    jobTitle: site.role,
+    jobTitle: `${site.role} · ${site.roleSecondary}`,
     description: site.description,
     address: {
       '@type': 'PostalAddress',

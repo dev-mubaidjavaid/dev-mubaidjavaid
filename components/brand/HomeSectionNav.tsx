@@ -11,6 +11,7 @@ const SECTIONS = [
   { href: '#technologies', id: 'technologies', label: 'Stack' },
   { href: '#timeline', id: 'timeline', label: 'Path' },
   { href: '#writing', id: 'writing', label: 'Writing' },
+  { href: '#faq', id: 'faq', label: 'FAQ' },
   { href: '#contact', id: 'contact', label: 'Contact' }
 ] as const
 

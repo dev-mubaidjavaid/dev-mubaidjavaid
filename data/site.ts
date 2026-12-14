@@ -29,10 +29,42 @@ export const heroContent = {
   /** Shares title keywords (Software Engineer / MERN / Next.js) for title-link alignment. */
   line: 'Software Engineer for MERN and Next.js products',
   paragraph:
-    'From SaaS platforms and fintech systems to healthcare and operational apps — I design and ship full-stack MERN and Next.js products with maintainable architecture and interfaces teams can trust. Remote-ready from Multan.',
+    'I build production SaaS, fintech, and healthcare platforms end-to-end — Next.js interfaces, Node APIs, and data models your team can extend after launch. Based in Multan; remote-ready worldwide.',
   availability: 'Open to freelance, contract, and full-time collaboration.',
   skills: ['MERN Stack', 'Next.js', 'SaaS platforms', 'Fintech', 'Healthcare']
 } as const
+
+/**
+ * Homepage FAQ — hire-intent answers that match visible copy (no invented stats).
+ * Used for GEO/SEO FAQPage JSON-LD + readable section.
+ */
+export const homeFaqs = [
+  {
+    question: 'What kind of Software Engineer work do you take?',
+    answer:
+      'Full-stack MERN and Next.js product work: SaaS and multi-tenant platforms, fintech and healthcare dashboards, operational tools, and MVP-to-production modernization. I own scope from discovery through launch and handover.'
+  },
+  {
+    question: 'Do you work remotely with clients outside Pakistan?',
+    answer:
+      'Yes. I am based in Multan and collaborate remotely with founders and teams worldwide. Typical first reply is within a business day on contact.'
+  },
+  {
+    question: 'How do I evaluate fit before hiring?',
+    answer:
+      'Open the case studies and GitHub profile on this site — architecture notes, live products, and delivery history are public. If the problem and stack match, email or use the contact form with goals, constraints, and timeline.'
+  },
+  {
+    question: 'What stack do you ship with most often?',
+    answer:
+      'Next.js, React, TypeScript, Node.js, Express, MongoDB or PostgreSQL, plus Tailwind / MUI / shadcn for UI. Hosting is usually Vercel for the web layer, with API or VPS hosting when the product needs it.'
+  },
+  {
+    question: 'Freelance, contract, or full-time?',
+    answer:
+      'All three, when the product and ownership model are clear. Share the problem and timeline first — I reply with fit, scope questions, or a clear no if I am not the right engineer.'
+  }
+] as const
 
 export const aboutPreview = {
   title: 'Engineering with product judgment',
@@ -229,9 +261,9 @@ export const brandServices = [
 export const services = brandServices
 
 export const contactCta = {
-  title: 'Ready to discuss a real product?',
+  title: 'Have a product that needs a clear build path?',
   body: 'Share the problem, stack constraints, and timeline. I reply with a clear next step — fit, scope questions, or a no if I am not the right engineer.',
-  support: 'Freelance, contract, and full-time. Remote-ready worldwide.',
+  support: 'Freelance, contract, and full-time · Multan, Pakistan · remote-ready worldwide',
   /** Primary conversion action — contact form / email inquiry */
   primaryAction: 'Discuss your project',
   primaryHref: '/contact'

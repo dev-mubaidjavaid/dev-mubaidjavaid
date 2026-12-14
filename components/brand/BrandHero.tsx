@@ -79,11 +79,12 @@ export function BrandHero () {
             {site.role} · {site.roleSecondary} · {site.location}
           </p>
 
+          {/* Brand display stays the visual hero; H1 carries title keywords for SEO. */}
           <p className='mt-5 font-display text-[clamp(2.75rem,6.5vw,4.75rem)] font-bold leading-[1.05] tracking-[-0.025em] text-white text-balance'>
             {site.name}
           </p>
 
-          <h1 className='mt-6 max-w-[28ch] font-display text-[clamp(1.35rem,2.8vw,2rem)] font-semibold leading-[1.2] tracking-[-0.02em] text-white text-pretty'>
+          <h1 className='mt-6 max-w-[30ch] font-display text-[clamp(1.35rem,2.8vw,2rem)] font-semibold leading-[1.2] tracking-[-0.02em] text-white text-pretty'>
             {heroContent.line}
           </h1>
 

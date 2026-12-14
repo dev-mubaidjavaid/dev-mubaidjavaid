@@ -8,7 +8,7 @@ import { ScrollProgressIndicator } from '@/components/system/ScrollProgressIndic
 import { SmoothScroll } from '@/components/system/SmoothScroll'
 import { site } from '@/data/site'
 import { Toaster } from 'sonner'
-import { personJsonLd, websiteJsonLd } from '@/lib/seo'
+import { personJsonLd, siteKeywords, websiteJsonLd } from '@/lib/seo'
 import type { Metadata, Viewport } from 'next'
 import { IBM_Plex_Mono, Plus_Jakarta_Sans, Syne } from 'next/font/google'
 import { Suspense } from 'react'
@@ -58,6 +58,9 @@ export const metadata: Metadata = {
     template: `%s · ${site.name}`
   },
   description: site.description,
+  authors: [{ name: site.name, url: site.url }],
+  creator: site.name,
+  keywords: [...siteKeywords],
   alternates: {
     // Absolute homepage — avoid tools normalizing bare `/` to `/index`.
     canonical: site.url
@@ -68,13 +71,13 @@ export const metadata: Metadata = {
     url: site.url,
     siteName: site.name,
     type: 'website',
-    locale: 'en',
+    locale: 'en_US',
     images: [
       {
         url: site.ogImage,
         width: 1200,
         height: 630,
-        alt: `${site.name} · ${site.role}`
+        alt: `${site.name} · ${site.role} · ${site.roleSecondary}`
       }
     ]
   },
@@ -86,7 +89,14 @@ export const metadata: Metadata = {
   },
   robots: {
     index: true,
-    follow: true
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1
+    }
   }
 }
 
